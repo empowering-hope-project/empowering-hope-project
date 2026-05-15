@@ -620,10 +620,24 @@ body {
     margin-bottom: 30px;
 }
 
+.help-description {
+    font-size: 20px;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    opacity: 0.9;
+}
+
 .help-text {
     font-size: 20px;
-    max-width: 600px;
+    max-width: 1000px;
     margin: 0 auto 50px auto;
+    opacity: 0.9;
+}
+
+.help-donate {
+    font-size: 20px;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
     opacity: 0.9;
 }
 
@@ -633,6 +647,13 @@ body {
     margin: 0 auto 50px auto;
     margin-top: 40px;
     margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+.help-doubts {
+    font-size: 20px;
+    max-width: 1000px;
+    margin: 40px auto 10px auto;
     opacity: 0.9;
 }
 
@@ -1014,4 +1035,14 @@ textarea {
 /* === Instagram carousel: show first card fully on mobile === */
 @media (max-width:768px){
   .insta-grid{justify-content:flex-start;}
+}
+
+
+/* Contact form anti-spam honeypot (hidden) */
+.hp-field{ display:none !important; }
+
+/* Contact form submit disabled state */
+.btn-submit:disabled{
+  opacity: .65;
+  cursor: not-allowed;
 }

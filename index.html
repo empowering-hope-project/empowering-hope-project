@@ -26,8 +26,9 @@
             <li><a href="#help" data-i18n="nav_help">WANT TO HELP?</a></li>
             <li><a href="#contact" data-i18n="nav_contact">CONTACT</a></li>
         </ul>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
-    <div class="language-selector">
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false"
+            aria-controls="nav-links">☰</button>
+        <div class="language-selector">
             <button id="lang-btn">🇬🇧 EN</button>
             <div class="lang-dropdown" id="lang-dropdown">
                 <a href="#" onclick="changeLanguage('en'); return false;"><img class="lang-flag" src="media/GB.png"
@@ -58,23 +59,28 @@
     <section id="about" class="about-section">
         <div class="about-image-container">
             <img src="media/hillary_2.jpeg" alt="Hillary with camera" class="about-img">
-        <section class="founder-section mobile-founder">
-        <div class="founder-info">
-            <div class="founder-red-line"></div>
-            <div>
-                <h3 class="founder-name">Byamugish Hillary</h3>
-                <p class="founder-title" data-i18n="founder_title">Founder · Photographer from Kabale, Uganda</p>
-                <a class="founder-ig" href="https://www.instagram.com/hillary_shots/" target="_blank"
-                    rel="noopener noreferrer" aria-label="Instagram @hillary_shots">
-                    <img class="founder-ig-icon" src="media/instagram_2.png" alt="" aria-hidden="true">
-                    <span class="founder-ig-handle">@hillary_shots</span>
-                </a>
-            </div>
+            <section class="founder-section mobile-founder">
+                <div class="founder-info">
+                    <div class="founder-red-line"></div>
+                    <div>
+                        <h3 class="founder-name">Byamugish Hillary</h3>
+                        <p class="founder-title" data-i18n="founder_title">Founder · Photographer from Kabale, Uganda
+                        </p>
+                        <a class="founder-ig" href="https://www.instagram.com/hillary_shots/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Instagram @hillary_shots">
+                            <img class="founder-ig-icon" src="media/instagram_2.png" alt="" aria-hidden="true">
+                            <span class="founder-ig-handle">@hillary_shots</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
         </div>
-    </section></div>
         <div class="about-content">
             <h3 class="section-label" data-i18n="about_label">ABOUT US</h3>
-            <h3 class="section-description" data-i18n="about_description">Empowering Hope Project was born from Byamugish Hillary’s desire to help the community in a completely selfless way. A project that began in early 2026 with the hope of bringing light and electricity to people living in the most remote areas of Uganda.</h3>
+            <h3 class="section-description" data-i18n="about_description">Empowering Hope Project was born from
+                Byamugish Hillary’s desire to help the community in a completely selfless way.
+                A project that began in early 2026 with the hope of bringing light and electricity to people living in
+                the most remote areas of Uganda.</h3>
             <h2 class="section-title" data-i18n="about_title">Solar light. Real hope.</h2>
             <div class="stats-container">
                 <div class="stat-item">
@@ -178,14 +184,20 @@
         <div class="help-content">
             <h3 class="section-label-center-yellow" data-i18n="help_label">♡ WANT TO HELP US?</h3>
             <h2 class="section-title-large" data-i18n="help_title">Your support powers a village.</h2>
+            <p class="help-description" data-i18n="help_description">With just $100, you can bring safe solar power to
+                one home, replacing dangerous kerosene lamps. And with $300,
+                you can make an even bigger difference by adding a 1,000‑liter drinking water tank.</p>
             <p class="help-text" data-i18n="help_text">Every contribution installs another solar panel — another evening
                 of homework, another safe night, another future lit up.</p>
+            <p class="help-donate" data-i18n="help_donate">You can donate easily via Xoom, a PayPal service</p>
             <a href="https://www.xoom.com" target="_blank" class="btn btn-primary" data-i18n="help_btn">DONATE VIA XOOM
                 →</a>
-            <p class="help-tutorial" data-i18n="help_tutorial">Don't know how to donate with XOOM? Follow these
+            <p class="help-tutorial" data-i18n="help_tutorial">Don't know how to donate with Xoom? Follow these
                 instructions</p>
             <a id="help-instructions-btn" href="media/Instructions_EN.pdf" target="_blank" class="btn btn-primary"
                 data-i18n="help_instructions">INSTRUCTIONS ↓</a>
+            <p class="help-doubts" data-i18n="help_doubts">Any questions? We’ll get back to you on WhatsApp or by email
+                as soon as we can!</p>
         </div>
     </section>
 
@@ -201,29 +213,17 @@
             </div>
         </div>
         <div class="contact-form-container">
-            <form id="contactForm">
+            <form id="contactForm" action="https://formspree.io/f/xnjwkkkr" method="POST">
+                <input type="hidden" name="site_lang" id="site_lang" value="en">
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name" data-i18n="form_name">NAME *</label>
                         <input type="text" id="name" name="name" required>
                     </div>
-                    <!--<div class="form-group">
-                        <label for="phone" data-i18n="form_phone">PHONE NUMBER</label>
-                        <div class="phone-input">
-                            <select id="country-code" name="countryCode">
-                                <option value="+44">🇬🇧 +44</option>
-                                <option value="+34">🇪🇸 +34</option>
-                                <option value="+49">🇩🇪 +49</option>
-                                <option value="+1">🇺🇸 +1</option>
-                                <option value="+256">🇺🇬 +256</option>
-                            </select>
-                            <input type="tel" id="phone" name="phone">
-                        </div>
-                    </div>-->
                 </div>
                 <div class="form-group">
                     <label for="email" data-i18n="form_email">EMAIL ADDRESS *</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="_replyto" required>
                 </div>
                 <div class="form-group">
                     <label for="subject" data-i18n="form_subject">SUBJECT *</label>
@@ -233,6 +233,7 @@
                     <label for="description" data-i18n="form_desc">DESCRIPTION *</label>
                     <textarea id="description" name="description" rows="5" required></textarea>
                 </div>
+                <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
                 <button type="submit" class="btn btn-primary btn-submit">
                     <span data-i18n="form_send">SEND</span> ⩥
                 </button>

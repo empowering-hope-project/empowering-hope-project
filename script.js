@@ -33,10 +33,13 @@ const translations = {
         insta_btn: "◎ FOLLOW ON INSTAGRAM",
         help_label: "♡ WANT TO HELP US?",
         help_title: "Your support powers a village.",
+        help_description: "With just $100, you can bring safe solar power to one home, replacing dangerous kerosene lamps. And with $300, you can make an even bigger difference by adding a 1,000‑liter drinking water tank.",
         help_text: "Every contribution installs another solar panel — another evening of homework, another safe night, another future lit up.",
+        help_donate: "You can donate easily via Xoom, a PayPal service.",
         help_btn: "DONATE VIA XOOM →",
-        help_tutorial: "Don't know how to donate with XOOM? Follow these instructions",
+        help_tutorial: "Don't know how to donate with Xoom? Follow these instructions",
         help_instructions: "INSTRUCTIONS ↓",
+        help_doubts: "Any questions? We’ll get back to you on WhatsApp or by email as soon as we can!",
         contact_title: "CONTACT",
         contact_subtitle: "We'd love to hear from you.",
         contact_phone: "Phone: +256 704 189 185",
@@ -71,10 +74,13 @@ const translations = {
         insta_btn: "◎ SÍGUENOS EN INSTAGRAM",
         help_label: "♡ ¿QUIERES AYUDARNOS?",
         help_title: "Tu apoyo enciende un pueblo.",
+        help_description: "Con solo 100$, puedes llevar energía solar segura a una vivienda, sustituyendo las peligrosas lámparas de queroseno. Y con 300$, tu ayuda llega aún más lejos: además, podremos instalar un tanque de agua potable de 1.000 litros.",
         help_text: "Cada contribución instala otro panel solar — otra noche de deberes, otra noche segura, otro futuro iluminado.",
+        help_donate: "Puedes donar fácilmente a través de Xoom, un servicio de PayPal.",
         help_btn: "DONA VÍA XOOM →",
-        help_tutorial: "¿No sabes cómo donar con XOOM? Sigue estas instrucciones.",
+        help_tutorial: "¿No sabes cómo donar con Xoom? Sigue estas instrucciones.",
         help_instructions: "INSTRUCCIONES ↓",
+        help_doubts: "¿Te quedan dudas? ¡Te las resolveremos por WhatsApp o por email tan pronto como podamos!",
         contact_title: "CONTACTO",
         contact_subtitle: "Nos encantaría saber de ti.",
         contact_phone: "Teléfono: +256 704 189 185",
@@ -109,10 +115,13 @@ const translations = {
         insta_btn: "◎ AUF INSTAGRAM FOLGEN",
         help_label: "♡ WOLLEN SIE UNS HELFEN?",
         help_title: "Ihre Unterstützung treibt ein Dorf an.",
+        help_description: "Mit nur 100 $ kannst du ein Zuhause mit sicherem Solarstrom versorgen und gefährliche Kerosinlampen ersetzen. Und mit 300 $ bewirkst du noch mehr: Zusätzlich können wir einen 1.000‑Liter‑Trinkwassertank installieren.",
         help_text: "Jeder Beitrag installiert ein weiteres Solarpanel – ein weiterer Abend für Hausaufgaben, eine weitere sichere Nacht, eine weitere beleuchtete Zukunft.",
+        help_donate: "Du kannst ganz einfach über Xoom spenden, einen Service von PayPal.",
         help_btn: "SPENDEN ÜBER XOOM →",
-        help_tutorial: "Sie wissen nicht, wie Sie mit XOOM spenden können? Folgen Sie diesen Anweisungen.",
+        help_tutorial: "Sie wissen nicht, wie Sie mit Xoom spenden können? Folgen Sie diesen Anweisungen.",
         help_instructions: "ANLEITUNG ↓",
+        help_doubts: "Hast du noch Fragen? Wir antworten dir so schnell wie möglich per WhatsApp oder E‑Mail!",
         contact_title: "KONTAKT",
         contact_subtitle: "Wir würden uns freuen, von Ihnen zu hören.",
         contact_phone: "Telefon: +256 704 189 185",
@@ -148,10 +157,13 @@ const translations = {
         insta_btn: "◎ SUIVRE SUR INSTAGRAM",
         help_label: "♡ VOUS VOULEZ NOUS AIDER ?",
         help_title: "Votre soutien illumine un village.",
+        help_description: "Avec seulement 100 $, tu peux apporter à un foyer une énergie solaire sûre, en remplaçant les dangereuses lampes à kérosène. Et avec 300 $, ton aide va encore plus loin : nous pourrons aussi installer un réservoir d’eau potable de 1 000 litres.",
         help_text: "Chaque contribution installe un panneau solaire de plus — une soirée de devoirs en plus, une nuit plus sûre, un avenir davantage éclairé.",
+        help_donate: "Tu peux faire un don facilement via Xoom, un service de PayPal.",
         help_btn: "FAIRE UN DON VIA XOOM →",
-        help_tutorial: "Vous ne savez pas comment faire un don avec XOOM ? Suivez ces instructions.",
+        help_tutorial: "Vous ne savez pas comment faire un don avec Xoom? Suivez ces instructions.",
         help_instructions: "INSTRUCTIONS ↓",
+        help_doubts: "Tu as encore des questions? Nous te répondrons sur WhatsApp ou par e‑mail dès que possible!",
         contact_title: "CONTACT",
         contact_subtitle: "Nous serions ravis d’échanger avec vous.",
         contact_phone: "Téléphone : +256 704 189 185",
@@ -228,40 +240,6 @@ document.addEventListener('DOMContentLoaded', () => {
     updateInstructionPdfLink(savedLang);
 });
 
-// Contact form logic
-document.getElementById('contactForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-
-    const name = document.getElementById('name').value;
-    const countryCode = document.getElementById('country-code').value;
-    const phone = document.getElementById('phone').value;
-    const email = document.getElementById('email').value;
-    const subject = document.getElementById('subject').value;
-    const description = document.getElementById('description').value;
-
-    const fullPhone = phone ? `${countryCode} ${phone}` : 'N/A';
-
-    // Format as a 2-column, 5-row table for the email body (plain text representation)
-    const emailBody = `
--------------------------------------------------
-| Field         | Details                       |
--------------------------------------------------
-| Nombre        | ${name.padEnd(29, ' ')} |
-| Teléfono      | ${fullPhone.padEnd(29, ' ')} |
-| Email         | ${email.padEnd(29, ' ')} |
-| Asunto        | ${subject.padEnd(29, ' ')} |
-| Descripción   | ${description.padEnd(29, ' ')} |
--------------------------------------------------
-    `;
-
-    // Alert for demonstration purposes
-    alert('Email prepared to be sent to hillary@hillaryugandatrips.com:\n' + emailBody);
-
-    // In a real scenario without a backend, mailto is the closest. 
-    // We will use mailto to open the user's email client
-    const mailtoLink = `mailto:hillary@hillaryugandatrips.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
-    window.location.href = mailtoLink;
-});
 
 // --- Masonry Grid (Grid + JS) ---
 // Requiere: .work-gallery.masonry-span con .grid-item que contiene un <img>
@@ -358,4 +336,23 @@ document.addEventListener('DOMContentLoaded', () => {
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
   document.addEventListener('click', (e) => { if (!nav.contains(e.target)) closeNav(); });
   window.addEventListener('resize', () => { if (window.innerWidth > 768) closeNav(); });
+});
+
+
+// Formspree submit UX (no backend)
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.getElementById('contactForm');
+  if (!form) return;
+
+  // Keep current language in a hidden field for the email
+  const langField = document.getElementById('site_lang');
+  if (langField) {
+    const savedLang = localStorage.getItem('lang') || 'en';
+    langField.value = savedLang;
+  }
+
+  form.addEventListener('submit', () => {
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+  });
 });
